@@ -1,0 +1,17 @@
+*.iml
+.gradle/
+.kotlin/
+.native-build/
+.cxx/
+/app/.cxx/
+/local.properties
+/keystore.properties
+*.keystore
+*.jks
+*.apk
+*.aab
+.DS_Store
+/build/
+/app/build/
+/app/src/main/jniLibs/
+.idea/
